@@ -8,9 +8,8 @@
 <!-- ACTION COMMAND BAR -->
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070B12)](https://www.linkedin.com/in/monesh-m-044547305/)
 [![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=070B12)](https://github.com/Mmonesh24)
-[![Email](https://img.shields.io/badge/COMMS-EMAIL-F5B942?style=for-the-badge&logo=gmail&logoColor=F5B942&labelColor=070B12)](mailto:monesh2310658@ssn.edu.in)
-[![Phone](https://img.shields.io/badge/VOICE-9360675152-22E58B?style=for-the-badge&logo=whatsapp&logoColor=22E58B&labelColor=070B12)](tel:+919360675152)
-[![Resume](https://img.shields.io/badge/DOSSIER-REQUEST_RESUME-A78BFA?style=for-the-badge&logo=readthedocs&logoColor=A78BFA&labelColor=070B12)](mailto:monesh2310658@ssn.edu.in?subject=Resume%20Request%20%E2%80%94%20Monesh%20M)
+[![Email](https://img.shields.io/badge/COMMS-EMAIL-F5B942?style=for-the-badge&logo=gmail&logoColor=F5B942&labelColor=070B12)](mailto:monesh24developer@gmail.com)
+[![Resume](https://img.shields.io/badge/DOSSIER-REQUEST_RESUME-A78BFA?style=for-the-badge&logo=readthedocs&logoColor=A78BFA&labelColor=070B12)](mailto:monesh24developer@gmail.com?subject=Resume%20Request%20%E2%80%94%20Monesh%20M)
 
 <img src="https://komarev.com/ghpvc/?username=Mmonesh24&color=00F0FF&style=for-the-badge&label=PROFILE+VIEWS&labelColor=070B12" alt="Profile Views"/>
 <img src="https://img.shields.io/github/followers/Mmonesh24?color=F5B942&style=for-the-badge&label=ALLIES&logo=github&logoColor=F5B942&labelColor=070B12" alt="GitHub Followers"/>
@@ -278,13 +277,13 @@ Objective   : Ship reliable, high-impact software & AI systems at scale
 
 <div align="center">
 
-**📧 monesh2310658@ssn.edu.in** &nbsp;·&nbsp; **📱 +91 9360675152** &nbsp;·&nbsp; **📍 Chennai, India**
+**📧 monesh24developer@gmail.com** &nbsp;·&nbsp; **📍 Chennai, India**
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070B12)](https://www.linkedin.com/in/monesh-m-044547305/)
 [![GitHub](https://img.shields.io/badge/GITHUB-MMONESH24-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=070B12)](https://github.com/Mmonesh24)
-[![Gmail](https://img.shields.io/badge/EMAIL-SEND_MESSAGE-F5B942?style=for-the-badge&logo=gmail&logoColor=F5B942&labelColor=070B12)](mailto:monesh2310658@ssn.edu.in)
+[![Gmail](https://img.shields.io/badge/EMAIL-SEND_MESSAGE-F5B942?style=for-the-badge&logo=gmail&logoColor=F5B942&labelColor=070B12)](mailto:monesh24developer@gmail.com)
 
 <br/><br/>
 
