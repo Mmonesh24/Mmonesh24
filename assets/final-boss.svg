@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 304" width="1200" height="304" role="img" aria-label="Final Boss Cleared: Vidya AI-Native University Management System">
+  <defs>
+    <linearGradient id="fbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140D19"/>
+      <stop offset="48%" stop-color="#0E1424"/>
+      <stop offset="100%" stop-color="#070B12"/>
+    </linearGradient>
+    <radialGradient id="fbGlow" cx="84%" cy="28%" r="46%">
+      <stop offset="0%" stop-color="#FF4D6D" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#F5B942" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bossBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF4D6D"/>
+      <stop offset="55%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#F5B942"/>
+    </linearGradient>
+    <clipPath id="fbClip"><polygon points="24.0,6.0 1176.0,6.0 1194.0,24.0 1194.0,280.0 1176.0,298.0 24.0,298.0 6.0,280.0 6.0,24.0"/></clipPath>
+    <clipPath id="bBarClip"><rect x="30" y="172" width="1140" height="6" rx="2"/></clipPath>
+    <pattern id="fbHex" width="36" height="31.18" patternUnits="userSpaceOnUse">
+      <path d="M18 0 L36 10.39 L36 20.78 L18 31.18 L0 20.78 L0 10.39 Z" fill="none" stroke="#3A1F36" stroke-width="0.6" opacity="0.25"/>
+    </pattern>
+    <filter id="fbRed" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4.0" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .bp { animation: bP 2.2s ease-in-out infinite; }
+      @keyframes bP { 0%,100%{opacity:0.75} 50%{opacity:1} }
+      .bShim { animation: bs 4.5s ease-in-out infinite; }
+      @keyframes bs { 0%{transform:translateX(-120px)} 100%{transform:translateX(1180px)} }
+    </style>
+  </defs>
+  <g clip-path="url(#fbClip)">
+    <rect width="1200" height="304" fill="url(#fbBg)"/>
+    <rect width="1200" height="304" fill="url(#fbHex)"/>
+    <rect width="1200" height="304" fill="url(#fbGlow)"/>
+
+    <!-- Subtle radial boss arena rings -->
+    <circle cx="1010" cy="86" r="110" fill="none" stroke="#FF4D6D" stroke-width="1" stroke-dasharray="16 10" opacity="0.22"/>
+    <circle cx="1010" cy="86" r="76" fill="none" stroke="#F5B942" stroke-width="1" stroke-dasharray="8 8" opacity="0.25"/>
+
+    <!-- Top Label & Defeated Badge -->
+    <text x="30" y="38" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="12" font-weight="700" fill="#FF4D6D" letter-spacing="2.2">▲ RAID BOSS ENCOUNTER // FINAL BOSS</text>
+    <polygon points="969.0,18.0 1163.0,18.0 1170.0,25.0 1170.0,39.0 1163.0,46.0 969.0,46.0 962.0,39.0 962.0,25.0" fill="#0C221A" stroke="#22E58B" stroke-width="1.3"/>
+    <circle class="bp" cx="980" cy="32" r="4" fill="#22E58B" filter="url(#fbRed)"/>
+    <text x="1074" y="36" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="11" font-weight="700" fill="#22E58B" text-anchor="middle" letter-spacing="1.4">★ BOSS DEFEATED</text>
+
+    <!-- Title -->
+    <text x="30" y="88" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="900" fill="#F4F8FC" letter-spacing="2">VIDYA</text>
+    <text x="190" y="82" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#CBD5E1">— AI-Native University Management System</text>
+    <line x1="30" y1="100" x2="760" y2="100" stroke="url(#bossBar)" stroke-width="2.2"/>
+
+    <!-- Tech Stack Pills -->
+    <polygon points="35.0,118.0 129.0,118.0 134.0,123.0 134.0,139.0 129.0,144.0 35.0,144.0 30.0,139.0 30.0,123.0" fill="#161224" stroke="#F5B942" stroke-width="0.9" stroke-opacity="0.7"/><text x="82.0" y="135" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="11" font-weight="700" fill="#FFE082" text-anchor="middle">Next.js 15</text><polygon points="149.0,118.0 243.0,118.0 248.0,123.0 248.0,139.0 243.0,144.0 149.0,144.0 144.0,139.0 144.0,123.0" fill="#161224" stroke="#F5B942" stroke-width="0.9" stroke-opacity="0.7"/><text x="196.0" y="135" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="11" font-weight="700" fill="#FFE082" text-anchor="middle">TypeScript</text><polygon points="263.0,118.0 341.0,118.0 346.0,123.0 346.0,139.0 341.0,144.0 263.0,144.0 258.0,139.0 258.0,123.0" fill="#161224" stroke="#F5B942" stroke-width="0.9" stroke-opacity="0.7"/><text x="302.0" y="135" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="11" font-weight="700" fill="#FFE082" text-anchor="middle">Supabase</text><polygon points="361.0,118.0 455.0,118.0 460.0,123.0 460.0,139.0 455.0,144.0 361.0,144.0 356.0,139.0 356.0,123.0" fill="#161224" stroke="#F5B942" stroke-width="0.9" stroke-opacity="0.7"/><text x="408.0" y="135" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="11" font-weight="700" fill="#FFE082" text-anchor="middle">PostgreSQL</text><polygon points="475.0,118.0 561.0,118.0 566.0,123.0 566.0,139.0 561.0,144.0 475.0,144.0 470.0,139.0 470.0,123.0" fill="#161224" stroke="#F5B942" stroke-width="0.9" stroke-opacity="0.7"/><text x="518.0" y="135" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="11" font-weight="700" fill="#FFE082" text-anchor="middle">Gemini AI</text>
+
+    <!-- Boss Health / Shipped Progress Bar -->
+    <text x="30" y="166" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#F5B942" letter-spacing="1.2">SHIPPED ARCHITECTURE SCALE</text>
+    <text x="1170" y="166" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#22E58B" text-anchor="end">RAID CLEARED  //  FULL-STACK + MULTI-AGENT AI</text>
+    <rect x="30" y="172" width="1140" height="6" rx="2" fill="#060B14"/>
+    <rect x="30" y="172" width="1140" height="6" rx="2" fill="url(#bossBar)"/>
+    <g clip-path="url(#bBarClip)"><rect class="bShim" x="30" y="172" width="110" height="6" fill="#FFFFFF" opacity="0.45"/></g>
+
+    <!-- 6 Loot / Telemetry Stat Tiles -->
+    <polygon points="40.0,186.0 198.3,186.0 208.3,196.0 208.3,262.0 198.3,272.0 40.0,272.0 30.0,262.0 30.0,196.0" fill="#0A1322" stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.75"/><rect x="44.0" y="186" width="150.33333333333334" height="2.5" fill="#00F0FF"/><text x="119.16666666666667" y="230" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="900" fill="#F4F8FC" text-anchor="middle">113K+</text><text x="119.16666666666667" y="253" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.5" font-weight="700" fill="#00F0FF" text-anchor="middle" letter-spacing="0.9">LINES OF CODE</text><polygon points="232.3,186.0 390.7,186.0 400.7,196.0 400.7,262.0 390.7,272.0 232.3,272.0 222.3,262.0 222.3,196.0" fill="#0A1322" stroke="#F5B942" stroke-width="1.3" stroke-opacity="0.75"/><rect x="236.33333333333334" y="186" width="150.33333333333334" height="2.5" fill="#F5B942"/><text x="311.5" y="230" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="900" fill="#F4F8FC" text-anchor="middle">29</text><text x="311.5" y="253" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.5" font-weight="700" fill="#F5B942" text-anchor="middle" letter-spacing="0.9">USER ROLES</text><polygon points="424.7,186.0 583.0,186.0 593.0,196.0 593.0,262.0 583.0,272.0 424.7,272.0 414.7,262.0 414.7,196.0" fill="#0A1322" stroke="#A78BFA" stroke-width="1.3" stroke-opacity="0.75"/><rect x="428.6666666666667" y="186" width="150.33333333333334" height="2.5" fill="#A78BFA"/><text x="503.83333333333337" y="230" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="900" fill="#F4F8FC" text-anchor="middle">20</text><text x="503.83333333333337" y="253" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.5" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="0.9">DEDICATED PORTALS</text><polygon points="617.0,186.0 775.3,186.0 785.3,196.0 785.3,262.0 775.3,272.0 617.0,272.0 607.0,262.0 607.0,196.0" fill="#0A1322" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.75"/><rect x="621.0" y="186" width="150.33333333333334" height="2.5" fill="#38BDF8"/><text x="696.1666666666666" y="230" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="900" fill="#F4F8FC" text-anchor="middle">259</text><text x="696.1666666666666" y="253" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.5" font-weight="700" fill="#38BDF8" text-anchor="middle" letter-spacing="0.9">API ENDPOINTS</text><polygon points="809.3,186.0 967.7,186.0 977.7,196.0 977.7,262.0 967.7,272.0 809.3,272.0 799.3,262.0 799.3,196.0" fill="#0A1322" stroke="#22E58B" stroke-width="1.3" stroke-opacity="0.75"/><rect x="813.3333333333334" y="186" width="150.33333333333334" height="2.5" fill="#22E58B"/><text x="888.5" y="230" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="900" fill="#F4F8FC" text-anchor="middle">15</text><text x="888.5" y="253" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.5" font-weight="700" fill="#22E58B" text-anchor="middle" letter-spacing="0.9">AI AGENTS</text><polygon points="1001.7,186.0 1160.0,186.0 1170.0,196.0 1170.0,262.0 1160.0,272.0 1001.7,272.0 991.7,262.0 991.7,196.0" fill="#0A1322" stroke="#FF4D6D" stroke-width="1.3" stroke-opacity="0.75"/><rect x="1005.6666666666667" y="186" width="150.33333333333334" height="2.5" fill="#FF4D6D"/><text x="1080.8333333333335" y="230" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="900" fill="#F4F8FC" text-anchor="middle">253</text><text x="1080.8333333333335" y="253" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.5" font-weight="700" fill="#FF4D6D" text-anchor="middle" letter-spacing="0.9">MCP TOOLS</text>
+  </g>
+  <polygon points="24.0,6.0 1176.0,6.0 1194.0,24.0 1194.0,280.0 1176.0,298.0 24.0,298.0 6.0,280.0 6.0,24.0" fill="none" stroke="#FF4D6D" stroke-width="1.6" stroke-opacity="0.72"/>
+  <g stroke="#F5B942" stroke-width="1.8" fill="none" stroke-linecap="square" opacity="0.8">
+      <path d="M14.0 30.0 V14.0 H30.0"/>
+      <path d="M1170.0 14.0 H1186.0 V30.0"/>
+      <path d="M1186.0 274.0 V290.0 H1170.0"/>
+      <path d="M30.0 290.0 H14.0 V274.0"/>
+    </g>
+</svg>

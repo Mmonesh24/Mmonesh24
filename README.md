@@ -1,317 +1,293 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00F7FF&height=250&section=header&text=MONESH%20M&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Software%20Engineer%20%7C%20AI%20Developer%20%7C%20Full-Stack%20Architect&descAlignY=55&descSize=20"/>
+<!-- HERO SPLASH BANNER -->
+<img src="assets/hero-banner.svg" width="100%" alt="Monesh M — Software Engineer, AI Developer, Full-Stack Architect" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=750&lines=%F0%9F%8E%AE+Welcome+to+Player+One's+Base;%E2%9A%94%EF%B8%8F+Full-Stack+%2B+AI+%2B+Security+Build;%F0%9F%8F%86+Hackathon+Champion+%7C+ImpactNexus'26;%F0%9F%9A%80+Currently+Grinding+New+XP..." alt="Typing SVG" />
-</a>
+<br/>
 
-<br>
+<!-- ACTION COMMAND BAR -->
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070B12)](https://www.linkedin.com/in/monesh-m-044547305/)
+[![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=070B12)](https://github.com/Mmonesh24)
+[![Email](https://img.shields.io/badge/COMMS-EMAIL-F5B942?style=for-the-badge&logo=gmail&logoColor=F5B942&labelColor=070B12)](mailto:monesh2310658@ssn.edu.in)
+[![Phone](https://img.shields.io/badge/VOICE-9360675152-22E58B?style=for-the-badge&logo=whatsapp&logoColor=22E58B&labelColor=070B12)](tel:+919360675152)
+[![Resume](https://img.shields.io/badge/DOSSIER-REQUEST_RESUME-A78BFA?style=for-the-badge&logo=readthedocs&logoColor=A78BFA&labelColor=070B12)](mailto:monesh2310658@ssn.edu.in?subject=Resume%20Request%20%E2%80%94%20Monesh%20M)
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000)](https://www.linkedin.com/in/monesh-m-044547305/)
-[![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/Mmonesh24)
-[![Gmail](https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:monesh2310658@ssn.edu.in)
-[![Phone](https://img.shields.io/badge/CALL-9360675152-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=000000)](tel:+919360675152)
-
-<img src="https://komarev.com/ghpvc/?username=Mmonesh24&color=00f7ff&style=for-the-badge&label=PROFILE+VISITORS"/>
-<img src="https://img.shields.io/github/followers/Mmonesh24?color=blueviolet&style=for-the-badge&label=FOLLOWERS&logo=github"/>
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-brightgreen?style=for-the-badge&logo=statuspage"/>
+<img src="https://komarev.com/ghpvc/?username=Mmonesh24&color=00F0FF&style=for-the-badge&label=PROFILE+VIEWS&labelColor=070B12" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/Mmonesh24?color=F5B942&style=for-the-badge&label=ALLIES&logo=github&logoColor=F5B942&labelColor=070B12" alt="GitHub Followers"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-22E58B?style=for-the-badge&logo=statuspage&logoColor=22E58B&labelColor=070B12" alt="Status: Open to Work"/>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🕹️ `01 //` CAMPAIGN REPLAY — MY JOURNEY
 
 <div align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420">
+  <img src="assets/journey.svg" width="100%" alt="Animated 2.5D side-scroller game showing Monesh M's journey from SSN 2023 to Open to Work 2027" />
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🎮 PLAYER CARD
+## 🎮 `02 //` OPERATOR DOSSIER — PLAYER CARD
 
-<table align="center">
+<div align="center">
+  <img src="assets/player-card.svg" width="100%" alt="Player Card and Attribute Hex Radar for Monesh M" />
+</div>
+
+> *Innovative Software Engineer and AI Developer specializing in Full-Stack Development and Machine Learning — with a proven record of shipping scalable, AI-powered applications that solve real-world problems. Currently grinding XP across web, mobile, security, and data-driven architecture.*
+
+<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🏆 `03 //` TROPHY ROOM — ACHIEVEMENTS
+
+<div align="center">
+  <img src="assets/trophies.svg" width="100%" alt="Achievements: ImpactNexus'26 Champion, Citi India Finalist, Innovate-X Finalist, Thoothukudi Cybersecurity Phase 2" />
+</div>
+
+<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## ⚔️ `04 //` ACTIVE QUEST LOG — WORK EXPERIENCE
+
+<table width="100%">
 <tr>
-<td>
-
-```yaml
-Player:      Monesh M
-Class:       Software Engineer / AI Developer
-Guild:       Sri Sivasubramania Nadar College of Engineering
-Server:      Chennai, India
-Main Build:  Full-Stack Development + Machine Learning
-HP:          ████████████████████ 100%
-MP (Coffee): ████████████████░░░░  85%
-Status:      🟢 Actively Questing — Open to Opportunities
-```
-
+<th width="26%" align="left">GUILD &amp; TIMELINE</th>
+<th width="46%" align="left">MISSION BRIEF</th>
+<th width="28%" align="left">XP GAINED</th>
+</tr>
+<tr>
+<td valign="top">
+  <b>DreamPi</b><br/>
+  <sub>Draxel Product Innovations</sub><br/><br/>
+  <img src="https://img.shields.io/badge/MAY_–_JUL_2026-FB923C?style=flat-square&labelColor=070B12"/>
+</td>
+<td valign="top">
+  <b>Software Engineering Intern</b> &nbsp; <img src="https://img.shields.io/badge/S--RANK-F5B942?style=flat-square&labelColor=070B12"/><br/>
+  Translated baseline requirements into scalable technical architecture and engineered the product end-to-end across the full stack.
+</td>
+<td valign="top">
+  <code>System Design</code><br/>
+  <code>Product Roadmap</code><br/>
+  <code>Agile Delivery</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+  <b>Chennai Metro Rail Limited</b><br/>
+  <sub>Enterprise Operational Tech</sub><br/><br/>
+  <img src="https://img.shields.io/badge/JUN_–_JUL_2025-38BDF8?style=flat-square&labelColor=070B12"/>
+</td>
+<td valign="top">
+  <b>Software Engineering Intern</b> &nbsp; <img src="https://img.shields.io/badge/EPIC-00F0FF?style=flat-square&labelColor=070B12"/><br/>
+  Digitized end-to-end competency certification workflows serving <b>5,000+</b> employees and contractors in live operations.
+</td>
+<td valign="top">
+  <code>Approval Workflows</code><br/>
+  <code>Security Audits</code><br/>
+  <code>Real-Time Issuance</code>
 </td>
 </tr>
 </table>
 
-<div align="center">
+<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-> 🧠 *Innovative Software Engineer and AI Developer specializing in Full-Stack Development and ML — proven record of shipping scalable AI-powered applications that solve real-world problems. Currently grinding XP across web, mobile, and data-driven architecture.* ⚔️
-
-</div>
-
----
-
-## 🏆 TROPHY ROOM
+## 💀 `05 //` BOSS BATTLES CLEARED — FEATURED PROJECTS
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Mmonesh24&theme=algolia&no-frame=true&no-bg=true&margin-w=15&row=1&column=7"/>
+  <img src="assets/final-boss.svg" width="100%" alt="Final Boss Defeated: Vidya AI-Native University Management System" />
 </div>
 
-<div align="center">
-
-| 🥇 Rank | 🏅 Event | 🗓️ Season |
-|:---:|:---|:---:|
-| 👑 **CHAMPION** | Winner — **ImpactNexus'26 Hackathon** | 2026 |
-| 🥈 **FINALIST** | Citi India Hackathon *(Ada Lovelace Day)* | 2025 |
-| 🥈 **FINALIST** | Innovate-X Hackathon | 2025 |
-| 🎯 **SHORTLISTED** | Thoothukudi Cybersecurity Hackathon — Phase 2 | 2025 |
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## ⚔️ ACTIVE QUEST LOG — WORK EXPERIENCE
+<br/>
 
 <table align="center" width="100%">
 <tr>
-<td width="15%" align="center">🏢<br><b>CMRL</b></td>
-<td width="85%">
-
-**Software Engineering Intern** — Chennai Metro Railways Limited
-📅 `June 2025` &nbsp; 📍 `Chennai, India`
-
-Deployed into a real-world operational technology environment, scaling systems that power live metro rail operations and management.
-
-`🎁 XP Gained:` Enterprise-scale engineering • Operational tech systems • Real-world deployment
-
+<td width="50%" valign="top">
+  <h3>🏋️ GrindTogether &nbsp; <img src="https://img.shields.io/badge/A--TIER-22E58B?style=flat-square&labelColor=070B12"/></h3>
+  <sub><b>Community Fitness Tracker</b></sub><br/><br/>
+  <img src="https://img.shields.io/badge/React-070B12?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Node.js-070B12?style=flat-square&logo=nodedotjs&logoColor=339933"/>
+  <img src="https://img.shields.io/badge/MongoDB-070B12?style=flat-square&logo=mongodb&logoColor=47A248"/>
+  <img src="https://img.shields.io/badge/Socket.io-070B12?style=flat-square&logo=socketdotio&logoColor=white"/>
+  <br/><br/>
+  Production-grade social fitness platform bridging trainees and trainers through real-time sync and gamified motivation.
+  <ul>
+    <li><b>Diet Engine:</b> Automated Healthy South Indian meal planning</li>
+    <li><b>Live Sync:</b> Socket-based real-time activity &amp; progress tracking</li>
+  </ul>
+</td>
+<td width="50%" valign="top">
+  <h3>📢 AdMorph &nbsp; <img src="https://img.shields.io/badge/S--TIER-F5B942?style=flat-square&labelColor=070B12"/></h3>
+  <sub><b>Multi-Agent AI Advertising Platform</b></sub><br/><br/>
+  <img src="https://img.shields.io/badge/React-070B12?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/FastAPI-070B12?style=flat-square&logo=fastapi&logoColor=009688"/>
+  <img src="https://img.shields.io/badge/LangGraph-070B12?style=flat-square&logo=langchain&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/Playwright-070B12?style=flat-square&logoColor=2EAD33"/>
+  <br/><br/>
+  Multi-agent pipeline converting a raw marketing brief into structured ad copy and production-ready creatives.
+  <ul>
+    <li><b>Agent Orchestration:</b> LangChain + LangGraph with Gemini/OpenAI routing</li>
+    <li><b>Scale Engine:</b> 1,000+ ad variations across 7 aspect ratios</li>
+  </ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3>🛡️ ShadowScan AI &nbsp; <img src="https://img.shields.io/badge/S--TIER-FF4D6D?style=flat-square&labelColor=070B12"/></h3>
+  <sub><b>Automated Security Auditor</b></sub><br/><br/>
+  <img src="https://img.shields.io/badge/React-070B12?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/FastAPI-070B12?style=flat-square&logo=fastapi&logoColor=009688"/>
+  <img src="https://img.shields.io/badge/SSE-070B12?style=flat-square&logo=fastapi&logoColor=FB923C"/>
+  <img src="https://img.shields.io/badge/Python-070B12?style=flat-square&logo=python&logoColor=3776AB"/>
+  <br/><br/>
+  Recursive discovery and vulnerability scanning platform that proactively audits web apps and GitHub repositories.
+  <ul>
+    <li><b>Live Telemetry:</b> Real-time scan progress streaming via SSE</li>
+    <li><b>Deep Audit:</b> Detects exposed secrets, SQLi &amp; XSS via AST parsing</li>
+  </ul>
+</td>
+<td width="50%" valign="top">
+  <h3>📜 Competency Certificate System &nbsp; <img src="https://img.shields.io/badge/A--TIER-38BDF8?style=flat-square&labelColor=070B12"/></h3>
+  <sub><b>Enterprise Credential Management</b></sub><br/><br/>
+  <img src="https://img.shields.io/badge/.NET_Core-070B12?style=flat-square&logo=dotnet&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/Angular-070B12?style=flat-square&logo=angular&logoColor=DD0031"/>
+  <img src="https://img.shields.io/badge/SQL_Server-070B12?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927"/>
+  <br/><br/>
+  Enterprise-grade credentialing platform engineered to manage master data and automate official certificate issuance.
+  <ul>
+    <li><b>API Core:</b> Clean, scalable RESTful backend architecture</li>
+    <li><b>Auto-Issuer:</b> On-the-fly PDF/Base64 certificate generation</li>
+  </ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3>🌱 EcoEcho &nbsp; <img src="https://img.shields.io/badge/B%2B--TIER-22E58B?style=flat-square&labelColor=070B12"/></h3>
+  <sub><b>Sustainable Social Marketplace</b></sub><br/><br/>
+  <img src="https://img.shields.io/badge/Flutter-070B12?style=flat-square&logo=flutter&logoColor=02569B"/>
+  <img src="https://img.shields.io/badge/Dart-070B12?style=flat-square&logo=dart&logoColor=0175C2"/>
+  <br/><br/>
+  Hybrid mobile app merging community social networking with a sustainable eco-friendly e-commerce marketplace.
+  <ul>
+    <li><b>Social Layer:</b> Community-driven activity feeds &amp; profiles</li>
+    <li><b>UX Craft:</b> Clean, intuitive mobile interface built for engagement</li>
+  </ul>
+</td>
+<td width="50%" valign="top">
+  <h3>🎲 Next Quest Loading... &nbsp; <img src="https://img.shields.io/badge/LOCKED-7C93B0?style=flat-square&labelColor=070B12"/></h3>
+  <sub><b>Upcoming Build</b></sub><br/><br/>
+  <img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-00F0FF?style=flat-square&labelColor=070B12"/>
+  <br/><br/>
+  New boss encounter currently in the forge. Open to collaborating on ambitious AI, Full-Stack, and Security builds.
+  <ul>
+    <li><b>Co-op Mode:</b> Reach out via LinkedIn or Email to team up</li>
+  </ul>
 </td>
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🕹️ BOSS BATTLES CLEARED — FEATURED PROJECTS
+## 🎒 `06 //` SKILL TREE &amp; LOADOUT
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-<h3>🏋️ GrindTogether</h3>
-<i>Community Fitness Tracker</i>
-<br><br>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
-<br><br>
-A production-grade social fitness platform bridging trainees and trainers through real-time sync and gamified motivation.
-<br><br>
-<b>✨ Special Abilities</b>
-<ul>
-<li>🥗 Healthy South Indian Diet Engine — automated meal planning</li>
-<li>⚡ Socket-based live activity sync for instant progress tracking</li>
-</ul>
-<a href="#">🔗 Live Demo</a>
-</td>
-<td width="50%" valign="top">
-<h3>📢 AdMorph</h3>
-<i>AI Advertising Platform</i>
-<br><br>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-<br><br>
-Converts single marketing briefs into multiple production-ready ad creatives via automated generative workflows.
-<br><br>
-<b>✨ Special Abilities</b>
-<ul>
-<li>🧠 AI Analytics Engine — NLP emotion detection + color psychology</li>
-<li>📈 Predicts CTR and ROAS automatically</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🛡️ ShadowScan AI</h3>
-<i>Security Auditor Platform</i>
-<br><br>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/SSE-FF6600?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<br><br>
-A recursive discovery and automated vulnerability scanning platform to proactively audit web apps and GitHub repos.
-<br><br>
-<b>✨ Special Abilities</b>
-<ul>
-<li>📡 Real-time scan tracking via SSE</li>
-<li>🔍 Detects exposed secrets, SQLi, and XSS using AST parsing</li>
-</ul>
-</td>
-<td width="50%" valign="top">
-<h3>📜 Competency Certificate System</h3>
-<i>Enterprise Credential Management</i>
-<br><br>
-<img src="https://img.shields.io/badge/.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
-<br><br>
-Enterprise-grade system engineered to handle master data and streamline issuance of official competency certificates.
-<br><br>
-<b>✨ Special Abilities</b>
-<ul>
-<li>🔌 Architected RESTful APIs</li>
-<li>📄 On-the-fly PDF/Base64 generation module</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🌱 EcoEcho</h3>
-<i>Environmental Platform</i>
-<br><br>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-<br><br>
-A hybrid mobile app merging social networking with a sustainable e-commerce marketplace to promote eco-friendly commerce.
-<br><br>
-<b>✨ Special Abilities</b>
-<ul>
-<li>📰 Community-driven activity feeds & profiles</li>
-<li>🎨 Clean, intuitive UI/UX for maximum engagement</li>
-</ul>
-</td>
-<td width="50%" valign="top">
-<h3>➕ Next Quest</h3>
-<i>Your Next Big Idea</i>
-<br><br>
-<img src="https://img.shields.io/badge/Loading...-333333?style=flat-square"/>
-<br><br>
-🎲 New boss battle loading — check back soon.
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="assets/skill-tree.svg" width="100%" alt="Skill Tree and Proficiency Levels" />
+</div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## 🎒 INVENTORY — TECH ARSENAL
+<br/>
 
 <div align="center">
 
-**⚔️ Languages**
-<br><br>
-<img src="https://skillicons.dev/icons?i=c,cs,java,python,js,ts&theme=dark" />
+**`⚔️ LANGUAGES`**<br/>
+<img src="https://skillicons.dev/icons?i=c,cs,java,python,js,ts&theme=dark" alt="Languages" />
 
-<br><br>
+<br/><br/>
 
-**🛠️ Frameworks & Engines**
-<br><br>
-<img src="https://skillicons.dev/icons?i=react,angular,spring,dotnet,tailwind,unity,blender&theme=dark" />
+**`🛠️ FRAMEWORKS & ENGINES`**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,fastapi,nodejs,spring,dotnet,tailwind,unity,blender&theme=dark" alt="Frameworks and Engines" />
 
-<br><br>
+<br/><br/>
 
-**🧠 Data & Machine Learning**
-<br><br>
-<img src="https://skillicons.dev/icons?i=python,sklearn,mysql,mongodb,firebase&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+**`🧠 DATA & MACHINE LEARNING`**<br/>
+<img src="https://skillicons.dev/icons?i=python,sklearn,mysql,postgres,mongodb,supabase,firebase&theme=dark" alt="Data and ML" /><br/>
+<img src="https://img.shields.io/badge/Pandas-070B12?style=flat-square&logo=pandas&logoColor=00F0FF"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-070B12?style=flat-square&logo=scikitlearn&logoColor=F5B942"/>
+<img src="https://img.shields.io/badge/LangGraph-070B12?style=flat-square&logo=langchain&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/Gemini_AI-070B12?style=flat-square&logo=googlegemini&logoColor=38BDF8"/>
 
-<br><br>
+<br/><br/>
 
-**🧰 Tools & Platforms**
-<br><br>
-<img src="https://skillicons.dev/icons?i=docker,redis,git,github&theme=dark" />
-<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+**`🧰 TOOLS & PLATFORMS`**<br/>
+<img src="https://skillicons.dev/icons?i=docker,redis,git,github&theme=dark" alt="Tools and Platforms" /><br/>
+<img src="https://img.shields.io/badge/JWT-070B12?style=flat-square&logo=jsonwebtokens&logoColor=00F0FF"/>
+<img src="https://img.shields.io/badge/Playwright-070B12?style=flat-square&logoColor=22E58B"/>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 📊 SKILL TREE — PROFICIENCY LEVELS
-
-<div align="center">
-
-| Skill | Level | Progress |
-|:---|:---:|:---|
-| 🖥️ Full-Stack Development | `Lvl 18` | ████████████████████░░ 90% |
-| 🤖 Machine Learning / AI | `Lvl 15` | █████████████████░░░░░ 78% |
-| 🏗️ System Design | `Lvl 14` | ████████████████░░░░░░ 72% |
-| 🛡️ Cybersecurity | `Lvl 12` | ██████████████░░░░░░░░ 62% |
-| 📱 Mobile Development | `Lvl 13` | ███████████████░░░░░░░ 68% |
-| ☁️ Cloud / DevOps | `Lvl 11` | █████████████░░░░░░░░░ 58% |
-
-*(Self-assessed XP bars — always grinding for the next level 📈)*
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## 📈 LIVE STATS DASHBOARD
+## 📈 `07 //` LIVE TELEMETRY — STATS &amp; ACTIVITY
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Mmonesh24&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mmonesh24&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&langs_count=8"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mmonesh24&show_icons=true&include_all_commits=true&count_private=true&bg_color=070B12&border_color=1B2E47&title_color=00F0FF&icon_color=F5B942&text_color=CBD5E1&ring_color=00F0FF&border_radius=12" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mmonesh24&layout=compact&bg_color=070B12&border_color=1B2E47&title_color=00F0FF&text_color=CBD5E1&langs_count=8&border_radius=12" alt="Top Languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mmonesh24&theme=radical&hide_border=true&background=0D1117"/>
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mmonesh24&theme=react-dark&hide_border=true&bg_color=0D1117" width="100%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mmonesh24&background=070B12&border=1B2E47&stroke=1B2E47&ring=00F0FF&fire=F5B942&currStreakNum=F4F8FC&sideNums=F4F8FC&currStreakLabel=00F0FF&sideLabels=CBD5E1&dates=7C93B0&border_radius=12" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mmonesh24&bg_color=070B12&color=CBD5E1&line=00F0FF&point=F5B942&area=true&area_color=00F0FF&hide_border=true&radius=12" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
 
 <div align="center">
 
-### 🐍 Contribution Snake
+### 🐍 `CONTRIBUTION SNAKE // DAILY REPLAY`
 
-<img src="https://raw.githubusercontent.com/Mmonesh24/Mmonesh24/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Mmonesh24/Mmonesh24/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
 
-<sub>⚙️ Snake animation auto-generates once the <code>snake.yml</code> GitHub Action is set up in this repo — instructions below.</sub>
+<sub>Live contribution grid — auto-updated daily via GitHub Actions.</sub>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🗺️ CURRENT MAIN QUEST
+## 🗺️ `08 //` CURRENT MAIN QUEST
 
-<div align="center">
-
-```diff
-+ 🎓 Pursuing B.E. in Computer Science and Engineering
-+ 🏛️ Sri Sivasubramania Nadar College of Engineering, Chennai (2023 - 2027)
-+ 🔥 Grinding side quests in AI, Full-Stack, and Security while leveling up for placements
+```yaml
+Quest Title : B.E. in Computer Science and Engineering
+Guild HQ    : Sri Sivasubramania Nadar College of Engineering, Chennai
+Duration    : 2023 – 2027
+Side Quests : AI Agents • Full-Stack Architecture • Cybersecurity • Placement Prep
+Objective   : Ship reliable, high-impact software & AI systems at scale
 ```
 
-</div>
+<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## 📬 SEND A MESSAGE TO PLAYER ONE
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="180">
-
-📧 **monesh2310658@ssn.edu.in** &nbsp;
-
-<a href="https://www.linkedin.com/in/monesh-m-044547305/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/Mmonesh24"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="mailto:monesh2310658@ssn.edu.in"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:2C5364,100:0F2027&height=150&section=footer"/>
+## 📬 `09 //` OPEN COMMS — MESSAGE PLAYER ONE
 
 <div align="center">
 
-### ⭐ *"Every commit is XP. Every bug is a boss fight. Every deploy is a level-up."* ⭐
+**📧 monesh2310658@ssn.edu.in** &nbsp;·&nbsp; **📱 +91 9360675152** &nbsp;·&nbsp; **📍 Chennai, India**
 
-![Visitor Count](https://profile-counter.glitch.me/Mmonesh24/count.svg)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070B12)](https://www.linkedin.com/in/monesh-m-044547305/)
+[![GitHub](https://img.shields.io/badge/GITHUB-MMONESH24-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=070B12)](https://github.com/Mmonesh24)
+[![Gmail](https://img.shields.io/badge/EMAIL-SEND_MESSAGE-F5B942?style=for-the-badge&logo=gmail&logoColor=F5B942&labelColor=070B12)](mailto:monesh2310658@ssn.edu.in)
+
+<br/><br/>
+
+<img src="assets/footer.svg" width="100%" alt="Save point reached: Every commit is XP. Every bug is a boss fight. Every deploy is a level-up." />
 
 </div>

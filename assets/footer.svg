@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-label="Save Point reached: Every commit is XP. Every bug is a boss fight. Every deploy is a level-up.">
+  <defs>
+    <linearGradient id="ftBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070B12"/>
+      <stop offset="52%" stop-color="#0C1C30"/>
+      <stop offset="100%" stop-color="#05080F"/>
+    </linearGradient>
+    <radialGradient id="ftGlow" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ftBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#F5B942" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ftClip"><polygon points="24.0,6.0 1176.0,6.0 1194.0,24.0 1194.0,152.0 1176.0,170.0 24.0,170.0 6.0,152.0 6.0,24.0"/></clipPath>
+    <filter id="ftGlowF" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .fDot { animation: fd 2s ease-in-out infinite; }
+      @keyframes fd { 0%,100%{opacity:1} 50%{opacity:0.35} }
+    </style>
+  </defs>
+  <g clip-path="url(#ftClip)">
+    <rect width="1200" height="176" fill="url(#ftBg)"/>
+    <rect width="1200" height="176" fill="url(#ftGlow)"/>
+    <line x1="12" y1="86" x2="1188" y2="86" stroke="url(#ftBar)" stroke-width="1.5"/>
+    <line x1="424.0" y1="86" x2="-500.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="440.0" y1="86" x2="-400.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="456.0" y1="86" x2="-300.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="472.0" y1="86" x2="-200.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="488.0" y1="86" x2="-100.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="504.0" y1="86" x2="0.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="520.0" y1="86" x2="100.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="536.0" y1="86" x2="200.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="552.0" y1="86" x2="300.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="568.0" y1="86" x2="400.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="584.0" y1="86" x2="500.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="600.0" y1="86" x2="600.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="616.0" y1="86" x2="700.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="632.0" y1="86" x2="800.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="648.0" y1="86" x2="900.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="664.0" y1="86" x2="1000.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="680.0" y1="86" x2="1100.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="696.0" y1="86" x2="1200.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="712.0" y1="86" x2="1300.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="728.0" y1="86" x2="1400.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="744.0" y1="86" x2="1500.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="760.0" y1="86" x2="1600.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="776.0" y1="86" x2="1700.0" y2="156" stroke="#00F0FF" stroke-width="0.7" opacity="0.16"/><line x1="16" y1="94.8" x2="1184" y2="94.8" stroke="#00F0FF" stroke-width="0.7" opacity="0.12"/><line x1="16" y1="110.7" x2="1184" y2="110.7" stroke="#00F0FF" stroke-width="0.7" opacity="0.15"/><line x1="16" y1="131.5" x2="1184" y2="131.5" stroke="#00F0FF" stroke-width="0.7" opacity="0.19"/><line x1="16" y1="156.0" x2="1184" y2="156.0" stroke="#00F0FF" stroke-width="0.7" opacity="0.24"/>
+
+    <!-- Save Point Crystal -->
+    <polygon points="600,26 614,42 600,58 586,42" fill="#0B1B2E" stroke="#00F0FF" stroke-width="1.8" filter="url(#ftGlowF)"/>
+    <polygon points="600,33 607,42 600,51 593,42" fill="#F5B942"/>
+
+    <!-- Quote -->
+    <text x="600" y="96" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#F4F8FC" text-anchor="middle" letter-spacing="0.5">&#8220;Every commit is <tspan fill="#00F0FF">XP</tspan>. Every bug is a <tspan fill="#FF4D6D">boss fight</tspan>. Every deploy is a <tspan fill="#F5B942">level-up</tspan>.&#8221;</text>
+
+    <!-- Status Strip -->
+    <rect x="6" y="142" width="1188" height="28" fill="#05080F" opacity="0.9"/>
+    <line x1="6" y1="142" x2="1194" y2="142" stroke="#1B2E47" stroke-width="1"/>
+    <circle class="fDot" cx="44" cy="156" r="3.5" fill="#22E58B"/>
+    <text x="58" y="160" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#22E58B" letter-spacing="1.4">SAVE POINT REACHED  •  OPEN TO OPPORTUNITIES</text>
+    <text x="1156" y="160" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" fill="#7C93B0" text-anchor="end" letter-spacing="1.2">PLAYER ONE: MONESH M  •  CHENNAI, INDIA  •  GG WP</text>
+  </g>
+  <polygon points="24.0,6.0 1176.0,6.0 1194.0,24.0 1194.0,152.0 1176.0,170.0 24.0,170.0 6.0,152.0 6.0,24.0" fill="none" stroke="#28466B" stroke-width="1.6"/>
+  <g stroke="#00F0FF" stroke-width="1.8" fill="none" stroke-linecap="square" opacity="0.72">
+      <path d="M14.0 28.0 V14.0 H28.0"/>
+      <path d="M1172.0 14.0 H1186.0 V28.0"/>
+      <path d="M1186.0 148.0 V162.0 H1172.0"/>
+      <path d="M28.0 162.0 H14.0 V148.0"/>
+    </g>
+</svg>

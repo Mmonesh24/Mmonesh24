@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 386" width="1200" height="386" role="img" aria-label="Player Card and Attribute Radar for Monesh M">
+  <defs>
+    <linearGradient id="pcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09111E"/>
+      <stop offset="55%" stop-color="#0C1728"/>
+      <stop offset="100%" stop-color="#070B12"/>
+    </linearGradient>
+    <radialGradient id="avatarAura" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#A78BFA" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="radarFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#A78BFA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F5B942" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="hpGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#16A34A"/><stop offset="100%" stop-color="#22E58B"/>
+    </linearGradient>
+    <linearGradient id="mpGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/><stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <pattern id="pcHex" width="36" height="31.18" patternUnits="userSpaceOnUse">
+      <path d="M18 0 L36 10.39 L36 20.78 L18 31.18 L0 20.78 L0 10.39 Z" fill="none" stroke="#18304C" stroke-width="0.6" opacity="0.22"/>
+    </pattern>
+    <filter id="pcGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .rot { animation: rSpin 24s linear infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes rSpin { to { transform: rotate(360deg); } }
+      .radarBreath { animation: rb 3.8s ease-in-out infinite; }
+      @keyframes rb { 0%,100%{opacity:0.86} 50%{opacity:1} }
+      .visor { animation: vis 2.6s ease-in-out infinite; }
+      @keyframes vis { 0%,100%{opacity:0.85} 50%{opacity:1} }
+      .pOnline { animation: po 1.8s ease-in-out infinite; }
+      @keyframes po { 0%,100%{opacity:1} 50%{opacity:0.35} }
+    </style>
+  </defs>
+
+  <polygon points="24.0,6.0 1176.0,6.0 1194.0,24.0 1194.0,362.0 1176.0,380.0 24.0,380.0 6.0,362.0 6.0,24.0" fill="url(#pcBg)" stroke="#28466B" stroke-width="1.6"/>
+  <polygon points="24.0,6.0 1176.0,6.0 1194.0,24.0 1194.0,362.0 1176.0,380.0 24.0,380.0 6.0,362.0 6.0,24.0" fill="url(#pcHex)"/>
+
+  <!-- Top Header Strip -->
+  <text x="30" y="38" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="13" font-weight="700" fill="#00F0FF" letter-spacing="2.2">◆ OPERATOR DOSSIER // PLAYER CARD</text>
+  <rect x="30" y="48" width="260" height="2" fill="#00F0FF" opacity="0.6"/>
+  <polygon points="990.0,18.0 1164.0,18.0 1170.0,24.0 1170.0,38.0 1164.0,44.0 990.0,44.0 984.0,38.0 984.0,24.0" fill="#141C2B" stroke="#F5B942" stroke-width="1.1"/>
+  <text x="1077" y="35" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#F5B942" text-anchor="middle" letter-spacing="1.6">★ RARITY: LEGENDARY</text>
+
+  <!-- LEFT: Operator Avatar Portrait Frame -->
+  <g transform="translate(30, 74)">
+    <polygon points="14.0,0.0 254.0,0.0 268.0,14.0 268.0,266.0 254.0,280.0 14.0,280.0 0.0,266.0 0.0,14.0" fill="#0A1322" stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.65"/>
+    <rect x="12" y="12" width="244" height="172" rx="6" fill="#07101C" stroke="#1B2E47" stroke-width="1"/>
+    <rect x="12" y="12" width="244" height="172" rx="6" fill="url(#avatarAura)"/>
+
+    <!-- Rotating hex halo behind operator -->
+    <g transform="translate(134, 96)">
+      <circle class="rot" r="64" fill="none" stroke="#00F0FF" stroke-width="1.2" stroke-dasharray="18 10 4 10" opacity="0.55"/>
+      <polygon points="0,-54 46.8,-27 46.8,27 0,54 -46.8,27 -46.8,-27" fill="none" stroke="#F5B942" stroke-width="0.9" opacity="0.35"/>
+    </g>
+
+    <!-- Stylized Tactical Engineer Silhouette Bust -->
+    <g transform="translate(134, 184)">
+      <!-- Armored Shoulders -->
+      <path d="M-76 0 L-62 -38 L-34 -52 L34 -52 L62 -38 L76 0 Z" fill="#132238" stroke="#2D4A6F" stroke-width="1.5"/>
+      <!-- Tactical Chest Plate -->
+      <path d="M-34 -52 L-22 0 H22 L34 -52 Z" fill="#0D192B"/>
+      <path d="M-24 -36 L0 -22 L24 -36" fill="none" stroke="#00F0FF" stroke-width="2" opacity="0.8"/>
+      <polygon points="0,-16 6,-10 0,-4 -6,-10" fill="#00F0FF" filter="url(#pcGlow)"/>
+      <!-- High Collar -->
+      <path d="M-26 -50 L-32 -70 L-18 -64 L18 -64 L32 -70 L26 -50 Z" fill="#1A2F4B" stroke="#00F0FF" stroke-width="0.8" stroke-opacity="0.5"/>
+      <!-- Neck -->
+      <rect x="-12" y="-76" width="24" height="20" fill="#1A2636"/>
+      <!-- Helmet / Head Silhouette -->
+      <path d="M-28 -108 C-28 -134 28 -134 28 -108 L26 -82 C20 -68 -20 -68 -26 -82 Z" fill="#18273C" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.5"/>
+      <!-- Hair / Tactical Hood Crest -->
+      <path d="M-30 -106 C-34 -138 34 -138 30 -106 L22 -116 L0 -122 L-22 -116 Z" fill="#0E1726"/>
+      <!-- Glowing Cyber Visor -->
+      <path class="visor" d="M-21 -102 L21 -102 L18 -92 L-18 -92 Z" fill="#00F0FF" filter="url(#pcGlow)"/>
+      <line x1="-15" y1="-99" x2="12" y2="-99" stroke="#FFFFFF" stroke-width="1.6" opacity="0.75"/>
+      <!-- Ear Comm -->
+      <rect x="-32" y="-106" width="6" height="18" rx="2" fill="#233B59" stroke="#F5B942" stroke-width="0.9"/>
+      <rect x="26" y="-106" width="6" height="18" rx="2" fill="#233B59" stroke="#F5B942" stroke-width="0.9"/>
+    </g>
+
+    <!-- Online Tag -->
+    <rect x="20" y="20" width="68" height="20" rx="3" fill="#07131D" stroke="#22E58B" stroke-width="0.9"/>
+    <circle class="pOnline" cx="31" cy="30" r="3" fill="#22E58B"/>
+    <text x="40" y="34" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.5" font-weight="700" fill="#22E58B">ACTIVE</text>
+
+    <!-- ID Tag -->
+    <text x="248" y="34" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.5" fill="#7C93B0" text-anchor="end">ID #2310658</text>
+
+    <!-- Name + Vital Bars -->
+    <text x="16" y="206" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#F4F8FC" letter-spacing="0.8">MONESH M</text>
+    <text x="252" y="206" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="11" font-weight="700" fill="#F5B942" text-anchor="end">LVL 21</text>
+
+    <text x="16" y="226" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10" fill="#7C93B0">HP</text>
+    <rect x="44" y="218" width="164" height="8" rx="2" fill="#050A12" stroke="#1B2E47" stroke-width="0.8"/>
+    <rect x="44" y="218" width="164" height="8" rx="2" fill="url(#hpGrad)"/>
+    <text x="252" y="226" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10" font-weight="700" fill="#22E58B" text-anchor="end">100%</text>
+
+    <text x="16" y="246" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10" fill="#7C93B0">MP</text>
+    <rect x="44" y="238" width="164" height="8" rx="2" fill="#050A12" stroke="#1B2E47" stroke-width="0.8"/>
+    <rect x="44" y="238" width="140" height="8" rx="2" fill="url(#mpGrad)"/>
+    <text x="252" y="246" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10" font-weight="700" fill="#00F0FF" text-anchor="end">85%</text>
+
+    <text x="134" y="268" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.5" fill="#4B6280" text-anchor="middle" letter-spacing="1.2">MP FUEL: SOUTH INDIAN COFFEE</text>
+  </g>
+
+  <!-- MIDDLE: Dossier Stat Rows -->
+  <polygon points="334.0,78.0 788.0,78.0 794.0,84.0 794.0,105.0 788.0,111.0 334.0,111.0 328.0,105.0 328.0,84.0" fill="#0A1322" stroke="#1B2E47" stroke-width="1"/><rect x="328" y="78" width="3.5" height="33" fill="#00F0FF"/><text x="344" y="99" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#7C93B0" letter-spacing="1.2">PLAYER</text><text x="454" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F4F8FC">Monesh M</text><polygon points="334.0,118.0 788.0,118.0 794.0,124.0 794.0,145.0 788.0,151.0 334.0,151.0 328.0,145.0 328.0,124.0" fill="#0A1322" stroke="#1B2E47" stroke-width="1"/><rect x="328" y="118" width="3.5" height="33" fill="#A78BFA"/><text x="344" y="139" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#7C93B0" letter-spacing="1.2">CLASS</text><text x="454" y="139" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F4F8FC">Software Engineer  /  AI Developer</text><polygon points="334.0,158.0 788.0,158.0 794.0,164.0 794.0,185.0 788.0,191.0 334.0,191.0 328.0,185.0 328.0,164.0" fill="#0A1322" stroke="#1B2E47" stroke-width="1"/><rect x="328" y="158" width="3.5" height="33" fill="#F5B942"/><text x="344" y="179" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#7C93B0" letter-spacing="1.2">GUILD</text><text x="454" y="179" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#CBD5E1">SSN College of Engineering</text><polygon points="334.0,198.0 788.0,198.0 794.0,204.0 794.0,225.0 788.0,231.0 334.0,231.0 328.0,225.0 328.0,204.0" fill="#0A1322" stroke="#1B2E47" stroke-width="1"/><rect x="328" y="198" width="3.5" height="33" fill="#38BDF8"/><text x="344" y="219" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#7C93B0" letter-spacing="1.2">SERVER</text><text x="454" y="219" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#CBD5E1">Chennai, India  (UTC +5:30)</text><polygon points="334.0,238.0 788.0,238.0 794.0,244.0 794.0,265.0 788.0,271.0 334.0,271.0 328.0,265.0 328.0,244.0" fill="#0A1322" stroke="#1B2E47" stroke-width="1"/><rect x="328" y="238" width="3.5" height="33" fill="#22E58B"/><text x="344" y="259" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#7C93B0" letter-spacing="1.2">MAIN BUILD</text><text x="454" y="259" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F4F8FC">Full-Stack  +  Machine Learning  +  Security</text><polygon points="334.0,278.0 788.0,278.0 794.0,284.0 794.0,305.0 788.0,311.0 334.0,311.0 328.0,305.0 328.0,284.0" fill="#0A1322" stroke="#1B2E47" stroke-width="1"/><rect x="328" y="278" width="3.5" height="33" fill="#22E58B"/><text x="344" y="299" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#7C93B0" letter-spacing="1.2">QUEST STATUS</text><text x="454" y="299" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#22E58B">Actively Questing — Open to Opportunities</text>
+  <polygon points="333.0,326.0 410.6,326.0 415.6,331.0 415.6,347.0 410.6,352.0 333.0,352.0 328.0,347.0 328.0,331.0" fill="#0D1C31" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.72"/><circle cx="338.0" cy="339" r="2.5" fill="#00F0FF"/><text x="375.8" y="342.5" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.2" font-weight="700" fill="#F4F8FC" text-anchor="middle" letter-spacing="0.4">FULL-STACK</text><polygon points="427.6,326.0 505.2,326.0 510.2,331.0 510.2,347.0 505.2,352.0 427.6,352.0 422.6,347.0 422.6,331.0" fill="#0D1C31" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.72"/><circle cx="432.6" cy="339" r="2.5" fill="#A78BFA"/><text x="470.40000000000003" y="342.5" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.2" font-weight="700" fill="#F4F8FC" text-anchor="middle" letter-spacing="0.4">AGENTIC AI</text><polygon points="522.2,326.0 599.8,326.0 604.8,331.0 604.8,347.0 599.8,352.0 522.2,352.0 517.2,347.0 517.2,331.0" fill="#0D1C31" stroke="#FF4D6D" stroke-width="1" stroke-opacity="0.72"/><circle cx="527.2" cy="339" r="2.5" fill="#FF4D6D"/><text x="565.0" y="342.5" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.2" font-weight="700" fill="#F4F8FC" text-anchor="middle" letter-spacing="0.4">SECURITY</text><polygon points="616.8,326.0 694.4,326.0 699.4,331.0 699.4,347.0 694.4,352.0 616.8,352.0 611.8,347.0 611.8,331.0" fill="#0D1C31" stroke="#22E58B" stroke-width="1" stroke-opacity="0.72"/><circle cx="621.8" cy="339" r="2.5" fill="#22E58B"/><text x="659.5999999999999" y="342.5" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.2" font-weight="700" fill="#F4F8FC" text-anchor="middle" letter-spacing="0.4">REAL-TIME</text><polygon points="711.4,326.0 789.0,326.0 794.0,331.0 794.0,347.0 789.0,352.0 711.4,352.0 706.4,347.0 706.4,331.0" fill="#0D1C31" stroke="#F5B942" stroke-width="1" stroke-opacity="0.72"/><circle cx="716.4" cy="339" r="2.5" fill="#F5B942"/><text x="754.1999999999999" y="342.5" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.2" font-weight="700" fill="#F4F8FC" text-anchor="middle" letter-spacing="0.4">MOBILE</text>
+
+  <!-- RIGHT: Attribute Hex Radar Chart -->
+  <g>
+    <polygon points="836.0,74.0 1156.0,74.0 1170.0,88.0 1170.0,340.0 1156.0,354.0 836.0,354.0 822.0,340.0 822.0,88.0" fill="#0A1322" stroke="#28466B" stroke-width="1.2"/>
+    <text x="842" y="96" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#F5B942" letter-spacing="1.6">◆ COMBAT ATTRIBUTES</text>
+    <text x="1150" y="96" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9.5" fill="#4B6280" text-anchor="end">HEX RADAR</text>
+    <polygon points="996.0,198.0 1011.6,207.0 1011.6,225.0 996.0,234.0 980.4,225.0 980.4,207.0" fill="none" stroke="#1B2E47" stroke-width="0.9" opacity="0.85"/><polygon points="996.0,180.0 1027.2,198.0 1027.2,234.0 996.0,252.0 964.8,234.0 964.8,198.0" fill="none" stroke="#1B2E47" stroke-width="0.9" opacity="0.85"/><polygon points="996.0,162.0 1042.8,189.0 1042.8,243.0 996.0,270.0 949.2,243.0 949.2,189.0" fill="none" stroke="#1B2E47" stroke-width="0.9" opacity="0.85"/><polygon points="996.0,144.0 1058.4,180.0 1058.4,252.0 996.0,288.0 933.6,252.0 933.6,180.0" fill="none" stroke="#28466B" stroke-width="1.2" opacity="0.85"/>
+    <line x1="996" y1="216" x2="996.0" y2="144.0" stroke="#1B2E47" stroke-width="0.9"/><line x1="996" y1="216" x2="1058.4" y2="180.0" stroke="#1B2E47" stroke-width="0.9"/><line x1="996" y1="216" x2="1058.4" y2="252.0" stroke="#1B2E47" stroke-width="0.9"/><line x1="996" y1="216" x2="996.0" y2="288.0" stroke="#1B2E47" stroke-width="0.9"/><line x1="996" y1="216" x2="933.6" y2="252.0" stroke="#1B2E47" stroke-width="0.9"/><line x1="996" y1="216" x2="933.6" y2="180.0" stroke="#1B2E47" stroke-width="0.9"/>
+    <polygon class="radarBreath" points="996.0,151.2 1044.6,187.9 1040.9,241.9 996.0,265.0 957.3,238.3 959.8,195.1" fill="url(#radarFill)" stroke="#00F0FF" stroke-width="2" filter="url(#pcGlow)"/>
+    <circle cx="996.0" cy="151.2" r="4.2" fill="#00F0FF" stroke="#070B12" stroke-width="1.5" filter="url(#pcGlow)"/><circle cx="1044.6" cy="187.9" r="4.2" fill="#A78BFA" stroke="#070B12" stroke-width="1.5" filter="url(#pcGlow)"/><circle cx="1040.9" cy="241.9" r="4.2" fill="#F5B942" stroke="#070B12" stroke-width="1.5" filter="url(#pcGlow)"/><circle cx="996.0" cy="265.0" r="4.2" fill="#22E58B" stroke="#070B12" stroke-width="1.5" filter="url(#pcGlow)"/><circle cx="957.3" cy="238.3" r="4.2" fill="#FF4D6D" stroke="#070B12" stroke-width="1.5" filter="url(#pcGlow)"/><circle cx="959.8" cy="195.1" r="4.2" fill="#38BDF8" stroke="#070B12" stroke-width="1.5" filter="url(#pcGlow)"/>
+    <text x="996.0" y="120.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10" font-weight="700" fill="#CBD5E1" text-anchor="middle">FULL-STACK</text><text x="996.0" y="133.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#00F0FF" text-anchor="middle">90%</text><text x="1071.7" y="170.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10" font-weight="700" fill="#CBD5E1" text-anchor="start">AI / ML</text><text x="1071.7" y="183.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#A78BFA" text-anchor="start">78%</text><text x="1071.7" y="262.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10" font-weight="700" fill="#CBD5E1" text-anchor="start">SYS DESIGN</text><text x="1071.7" y="275.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#F5B942" text-anchor="start">72%</text><text x="996.0" y="314.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10" font-weight="700" fill="#CBD5E1" text-anchor="middle">MOBILE</text><text x="996.0" y="327.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#22E58B" text-anchor="middle">68%</text><text x="920.3" y="262.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10" font-weight="700" fill="#CBD5E1" text-anchor="end">SECURITY</text><text x="920.3" y="275.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#FF4D6D" text-anchor="end">62%</text><text x="920.3" y="170.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10" font-weight="700" fill="#CBD5E1" text-anchor="end">CLOUD</text><text x="920.3" y="183.0" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="10.5" font-weight="700" fill="#38BDF8" text-anchor="end">58%</text>
+    <text x="996" y="346" font-family="'Consolas', 'Cascadia Code', 'Menlo', monospace" font-size="9" fill="#4B6280" text-anchor="middle" letter-spacing="1">SELF-ASSESSED SKILL MATRIX</text>
+  </g>
+
+  <g stroke="#00F0FF" stroke-width="1.8" fill="none" stroke-linecap="square" opacity="0.75">
+      <path d="M14.0 30.0 V14.0 H30.0"/>
+      <path d="M1170.0 14.0 H1186.0 V30.0"/>
+      <path d="M1186.0 356.0 V372.0 H1170.0"/>
+      <path d="M30.0 372.0 H14.0 V356.0"/>
+    </g>
+</svg>
